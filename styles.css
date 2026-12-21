@@ -821,3 +821,8 @@ dialog{border:1px solid #e0eae4;box-shadow:0 24px 80px rgba(20,47,34,.25)}
 .attendance-team .role-col{left:200px!important}
 .attendance-team .exclude-col .month-exclude{width:10px!important;min-width:10px!important;max-width:10px!important;padding:0!important;font-size:12px;overflow:hidden}
 .attendance-team tfoot .summary-label,.attendance-team.summary-table .summary-label{width:305px!important;min-width:305px!important;max-width:305px!important}
+
+/* Mantém as células da faixa alinhadas às colunas da tabela. */
+.attendance-team th.person-col,.attendance-team td.person-col{display:table-cell!important}
+.attendance-team thead th.person-col{white-space:nowrap}
+.attendance-team .exclude-col{margin:0!important}
