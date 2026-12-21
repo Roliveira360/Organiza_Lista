@@ -854,3 +854,26 @@ dialog{border:1px solid #e0eae4;box-shadow:0 24px 80px rgba(20,47,34,.25)}
   opacity:1!important;
 }
 .attendance-sticky-overlay{box-shadow:0 2px 6px rgba(20,48,35,.25)}
+
+/* Colunas dos dias na lista de presença. */
+.attendance-team:not(.summary-table) .day-col{
+  width:35px!important;min-width:35px!important;max-width:35px!important;
+}
+.attendance-team:not(.summary-table){
+  width:calc(305px + var(--attendance-days, 31) * 35px)!important;
+  min-width:calc(305px + var(--attendance-days, 31) * 35px)!important;
+  max-width:calc(305px + var(--attendance-days, 31) * 35px)!important;
+}
+.attendance-team .day-col .status-cell{width:31px!important;min-width:0!important;max-width:31px!important;padding:0!important}
+
+/* Datas completas em uma única linha. */
+.attendance-team:not(.summary-table) .day-col{
+  width:44px!important;min-width:44px!important;max-width:44px!important;
+  white-space:nowrap!important;
+}
+.attendance-team:not(.summary-table) .day-date{white-space:nowrap!important;display:block}
+.attendance-team:not(.summary-table){
+  width:calc(305px + var(--attendance-days, 31) * 44px)!important;
+  min-width:calc(305px + var(--attendance-days, 31) * 44px)!important;
+  max-width:calc(305px + var(--attendance-days, 31) * 44px)!important;
+}
