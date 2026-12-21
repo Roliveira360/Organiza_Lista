@@ -826,3 +826,31 @@ dialog{border:1px solid #e0eae4;box-shadow:0 24px 80px rgba(20,47,34,.25)}
 .attendance-team th.person-col,.attendance-team td.person-col{display:table-cell!important}
 .attendance-team thead th.person-col{white-space:nowrap}
 .attendance-team .exclude-col{margin:0!important}
+
+/* Larguras fixas para alinhar a faixa, o X e a função. */
+.attendance-team:not(.summary-table){
+  width:calc(305px + var(--attendance-days, 31) * 42px)!important;
+  min-width:calc(305px + var(--attendance-days, 31) * 42px)!important;
+  max-width:calc(305px + var(--attendance-days, 31) * 42px)!important;
+  border-spacing:0!important;
+}
+.attendance-team thead .person-col,.attendance-team thead .exclude-col,
+.attendance-team thead .role-col,.attendance-team thead .day-col{
+  background:color-mix(in srgb,var(--team-color) 12%,white)!important;
+  border-bottom:2px solid var(--team-color)!important;
+}
+
+/* Faixa fixa de presença com contraste de leitura. */
+.attendance-sticky-overlay .attendance-team thead th{
+  background:color-mix(in srgb,var(--team-color) 30%,white)!important;
+  color:#17231f!important;
+  border-bottom:2px solid var(--team-color)!important;
+  opacity:1!important;
+}
+.attendance-sticky-overlay .attendance-team thead th .day-date,
+.attendance-sticky-overlay .attendance-team thead th .weekday-label,
+.attendance-sticky-overlay .attendance-team thead th .attendance-team-count{
+  color:#17231f!important;
+  opacity:1!important;
+}
+.attendance-sticky-overlay{box-shadow:0 2px 6px rgba(20,48,35,.25)}
