@@ -877,3 +877,84 @@ dialog{border:1px solid #e0eae4;box-shadow:0 24px 80px rgba(20,47,34,.25)}
   min-width:calc(305px + var(--attendance-days, 31) * 44px)!important;
   max-width:calc(305px + var(--attendance-days, 31) * 44px)!important;
 }
+
+/* Folga/escala mantém a célula e a cor do antigo DSR. */
+.attendance-team .status-cell.status-DSR{
+  font-size:7px!important;letter-spacing:-.25px;white-space:nowrap;
+  width:42px!important;max-width:42px!important;min-width:0!important;
+}
+
+.attendance-team .status-FOLGA,.status-FOLGA{background:#edf3ff;color:#376ec5}
+.attendance-team .status-cell.status-DSR{font-size:10px!important}
+.attendance-team .status-cell.status-FOLGA{font-size:7px!important;letter-spacing:-.25px;white-space:nowrap;width:42px!important;max-width:42px!important}
+
+/* Folga/escala em duas linhas dentro da célula. */
+.attendance-team .day-col .status-cell.status-FOLGA{
+  width:40px!important;max-width:40px!important;min-width:0!important;
+  font-size:8px!important;letter-spacing:0!important;white-space:normal!important;
+  line-height:1.05!important;padding:1px!important;overflow:hidden;
+  height:27px!important;text-align:center;overflow-wrap:normal;
+}
+
+/* Acabamento da área de presença */
+#view:has(.attendance-panel) .hero-strip{gap:14px;align-items:center}
+#view:has(.attendance-panel) .legend{gap:6px}
+#view:has(.attendance-panel) .legend-item{border-radius:20px;padding:5px 10px;box-shadow:0 1px 3px #20342a0c;font-size:11px}
+#view:has(.attendance-panel) .legend-item:has(b[style*="#a44d12"]){background:#fff1dc;border-color:#edc58f;color:#85410e}
+#view:has(.attendance-panel) .quick-fill-panel{background:linear-gradient(110deg,#fff,#f4f8f5);border:1px solid #d8e5dd;border-radius:16px;padding:12px 15px;box-shadow:0 3px 10px #1937290d;gap:12px}
+#view:has(.attendance-panel) .quick-fill-label{color:#126348;letter-spacing:1px;font-weight:800}
+#view:has(.attendance-panel) .quick-fill-actions{gap:7px;flex-wrap:wrap}
+#view:has(.attendance-panel) .quick-fill-actions .quick-fill-dsr{background:#fff0d9;color:#85410e;border:1px solid #e5b575;border-radius:11px;font-weight:700}
+#view:has(.attendance-panel) .quick-fill-actions .quick-fill-dsr:hover{background:#ffe3b8}
+.attendance-team .status-cell.status-FOLGA,.status-FOLGA{background:#fff0d9;color:#85410e;border-color:#e5b575}
+.attendance-team .status-cell.status-FOLGA:hover{background:#ffe3b8;outline-color:#e5b575}
+
+/* Padrão visual das telas */
+body:not(:has(.chart-section-head)){
+  --surface:#fff;--canvas:#f3f6f4;--ink:#20342b;--muted:#62736a;
+  --line:#dbe5df;--green:#126348;--green-dark:#0d513a;
+  --mint:#e5f2eb;--shadow:0 3px 12px #1937290c;
+}
+body:not(:has(.chart-section-head)){background:var(--canvas);color:var(--ink)}
+body:not(:has(.chart-section-head)) .main-content{background:var(--canvas)}
+#view:not(:has(.chart-section-head)) .page-heading{margin-bottom:14px;gap:10px}
+#view:not(:has(.chart-section-head)) .page-heading h1{font-size:clamp(24px,3vw,32px);letter-spacing:-.8px;color:var(--ink)}
+#view:not(:has(.chart-section-head)) .page-heading p,#view:not(:has(.chart-section-head)) .person-sub,#view:not(:has(.chart-section-head)) .small-note{color:var(--muted)}
+#view:not(:has(.chart-section-head)) .panel{border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);background:var(--surface)}
+#view:not(:has(.chart-section-head)) .section-title,#view:not(:has(.chart-section-head)) .section-head h2{color:var(--ink);font-weight:700;letter-spacing:-.2px}
+#view:not(:has(.chart-section-head)) .filter-btn,#view:not(:has(.chart-section-head)) .btn,#view:not(:has(.chart-section-head)) .icon-btn,.dialog-actions .btn{
+  border-radius:10px;font-weight:700;transition:background .15s,border-color .15s;
+}
+#view:not(:has(.chart-section-head)) .filter-btn:not(.active),#view:not(:has(.chart-section-head)) .btn.secondary{background:#f7faf8;color:#42584b;border:1px solid var(--line)}
+#view:not(:has(.chart-section-head)) .filter-btn.active,#view:not(:has(.chart-section-head)) .btn.primary{background:var(--green);color:#fff;border-color:var(--green)}
+#view:not(:has(.chart-section-head)) .filter-btn:focus-visible,#view:not(:has(.chart-section-head)) .btn:focus-visible,#view:not(:has(.chart-section-head)) .status-cell:focus-visible{outline:2px solid #268564;outline-offset:2px}
+body:not(:has(.chart-section-head)) .sidebar{border-color:var(--line)}
+body:not(:has(.chart-section-head)) .nav-link.active{background:var(--mint);color:var(--green-dark)}
+#view:not(:has(.chart-section-head)) .stat-card{padding:14px 16px}
+#view:not(:has(.chart-section-head)) .stat-label{color:var(--muted);font-weight:600}
+#view:not(:has(.chart-section-head)) .stat-value{color:var(--ink)}
+#view:not(:has(.chart-section-head)) .stat-value.is-negative{color:#bd3530}
+#view:not(:has(.chart-section-head)) .stat-value.is-positive{color:#2468ba}
+#view:not(:has(.chart-section-head)) .people-panel,#view:not(:has(.chart-section-head)) .teams-panel,#view:not(:has(.chart-section-head)) .roles-panel,#view:not(:has(.chart-section-head)) .report-card{padding:14px}
+#view:not(:has(.chart-section-head)) .person-row,#view:not(:has(.chart-section-head)) .supplemental-row{border-color:var(--line)}
+#view:not(:has(.chart-section-head)) .month-control{border-color:var(--line);border-radius:12px;box-shadow:var(--shadow)}
+#view:not(:has(.chart-section-head)) .attendance-panel{overflow:visible}
+#view:not(:has(.chart-section-head)) .quick-fill-panel{background:linear-gradient(110deg,#fff,#edf5f0);border-color:#d3e3d9}
+#view:not(:has(.chart-section-head)) .quick-fill-actions .quick-fill-dsr{background:#fff0d9;color:#85410e;border:1px solid #e5b575}
+#view:not(:has(.chart-section-head)) .status-sheet-section,#view:not(:has(.chart-section-head)) .role-presence-summary{border-radius:8px}
+@media(max-width:600px){
+  #view:not(:has(.chart-section-head)) .page-heading{margin-bottom:10px}
+  #view:not(:has(.chart-section-head)) .panel:not(.attendance-panel){border-radius:12px}
+  #view:not(:has(.chart-section-head)) .stat-card{padding:10px}
+  #view:not(:has(.chart-section-head)) .quick-fill-panel{padding:10px}
+  #view:not(:has(.chart-section-head)) .quick-fill-actions{gap:5px;flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){
+  #view:not(:has(.chart-section-head)) .filter-btn,#view:not(:has(.chart-section-head)) .btn,#view:not(:has(.chart-section-head)) .icon-btn{transition:none}
+}
+
+.monthly-hired-tools{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:8px 0;color:#52685b;font-size:12px;font-weight:700}
+.monthly-hired-tools .filter-btn{border:1px solid #d6e4db;border-radius:9px;background:#f5f9f6;color:#126348;padding:6px 10px}
+
+#view .monthly-registered-card .stat-value{color:#2673d9!important}
+#view .monthly-dismissed-card .stat-value{color:#c94040!important}
