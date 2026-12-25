@@ -958,3 +958,27 @@ body:not(:has(.chart-section-head)) .nav-link.active{background:var(--mint);colo
 
 #view .monthly-registered-card .stat-value{color:#2673d9!important}
 #view .monthly-dismissed-card .stat-value{color:#c94040!important}
+
+.status-FERIADO,.attendance-team .status-cell.status-FERIADO,.status-sheet-mark.status-FERIADO{
+  background:#d9f1ef;color:#08676c;border-color:#92c9c5;
+}
+.quick-fill-holiday{background:#d9f1ef;color:#08676c;border:1px solid #92c9c5;border-radius:11px;padding:9px 13px;font-weight:700}
+.quick-fill-holiday:hover{background:#c4e8e5}
+
+.attendance-team .day-col .status-cell.status-FERIADO{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:40px!important;max-width:40px!important;min-width:0!important;
+  height:27px!important;padding:0!important;white-space:nowrap!important;
+  font-size:8px!important;font-weight:700;letter-spacing:-.2px;line-height:1;
+  border-radius:8px;overflow:hidden;
+}
+
+/* Legenda de feriado com o mesmo acabamento das demais etiquetas. */
+#view:has(.attendance-panel) .legend-item:has(b[style*="#087c83"]){
+  background:#fff!important;border:1px solid #dce6df!important;color:#294135!important;
+}
+#view:has(.attendance-panel) .legend-item:has(b[style*="#087c83"]) b{color:#52615a!important}
+
+#view:has(.attendance-panel) .legend-item:has(b[style*="#a44d12"]){
+  background:#fff!important;border:1px solid #dce6df!important;color:#294135!important;
+}
